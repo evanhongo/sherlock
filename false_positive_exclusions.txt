@@ -1,4 +1,6 @@
+APClips
 Airliners
+AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
@@ -16,7 +18,6 @@ Linktree
 ObservableHQ
 Odysee
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -28,7 +29,6 @@ SlideShare
 Splice
 Spotify
 Trakt
-TrashboxRU
 TryHackMe
 Velomania
 Vero
@@ -37,9 +37,11 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
