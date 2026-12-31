@@ -4,7 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Codecademy
@@ -14,7 +13,6 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-GitHub
 Hashnode
 Hubski
 Instapaper
@@ -40,6 +38,7 @@ Velomania
 Vero
 Wikipedia
 YandexMusic
+authorSTREAM
 dailykos
 fixya
 hunting
