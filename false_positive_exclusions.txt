@@ -4,6 +4,8 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
+Blogger
 Championat
 Chatujme.cz
 Codecademy
@@ -18,6 +20,7 @@ Hubski
 Instapaper
 Kongregate
 Linktree
+LushStories
 Memrise
 Minecraft
 ObservableHQ
@@ -38,7 +41,6 @@ Velomania
 Vero
 Wikipedia
 YandexMusic
-authorSTREAM
 dailykos
 fixya
 hunting
